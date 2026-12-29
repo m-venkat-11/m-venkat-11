@@ -29,7 +29,7 @@
 
     <g transform="translate(20, 56)" clip-path="url(#barClip)">
       <rect width="455" height="11" fill="#1e293b"/>
-      <rect x="0.00" y="0" width="278.73" height="11" fill="#3178c6"/><rect x="278.73" y="0" width="85.86" height="11" fill="#f1e05a"/><rect x="364.59" y="0" width="41.38" height="11" fill="#663399"/><rect x="405.97" y="0" width="24.90" height="11" fill="#e34c26"/><rect x="430.87" y="0" width="15.89" height="11" fill="#A97BFF"/><rect x="446.76" y="0" width="4.47" height="11" fill="#3572A5"/><rect x="451.23" y="0" width="2.67" height="11" fill="#3b82f6"/><rect x="453.91" y="0" width="1.09" height="11" fill="#178600"/>
+      <rect x="0.00" y="0" width="279.48" height="11" fill="#3178c6"/><rect x="279.48" y="0" width="85.53" height="11" fill="#f1e05a"/><rect x="365.01" y="0" width="41.15" height="11" fill="#663399"/><rect x="406.16" y="0" width="24.80" height="11" fill="#e34c26"/><rect x="430.96" y="0" width="15.83" height="11" fill="#A97BFF"/><rect x="446.79" y="0" width="4.46" height="11" fill="#3572A5"/><rect x="451.25" y="0" width="2.66" height="11" fill="#3b82f6"/><rect x="453.91" y="0" width="1.09" height="11" fill="#178600"/>
     </g>
 
     <g transform="translate(20, 96)">
@@ -37,7 +37,7 @@
       <g transform="translate(0, 0)">
         <circle cx="5" cy="-4" r="4.5" fill="#3178c6"/>
         <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">TypeScript</text>
-        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">61.2%</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">61.4%</text>
       </g>
       <g transform="translate(238, 0)">
         <circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/>
@@ -47,12 +47,12 @@
       <g transform="translate(0, 29)">
         <circle cx="5" cy="-4" r="4.5" fill="#663399"/>
         <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">CSS</text>
-        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">9.1%</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">9.0%</text>
       </g>
       <g transform="translate(238, 29)">
         <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
         <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">HTML</text>
-        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">5.5%</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">5.4%</text>
       </g>
       <g transform="translate(0, 58)">
         <circle cx="5" cy="-4" r="4.5" fill="#A97BFF"/>
