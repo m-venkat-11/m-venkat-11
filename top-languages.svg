@@ -1,25 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="71" class="">
-    <defs>
-        <style/>
-    </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#777}h2,h3{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400}h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3,svg{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.column,.field{display:flex;align-items:center}.field{margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.column{flex-direction:column}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}#metrics-end,.fill-width{width:100%}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
-    <style/>
-    <foreignObject x="0" y="0" width="100%" height="100%">
-        <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
-            <section>
-                <h2 class="field">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                        <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
-                    </svg>
-                    0 Languages
-                </h2>
-            </section>
-            <section class="column">
-                <h3 class="field">Most used languages</h3>
-                <div class="field center horizontal-wrap fill-width">
-                </div>
-            </section>
-        </div>
-        <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
-    </foreignObject>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 215" width="495px" height="215px">
+  <defs>
+    <clipPath id="langClip">
+      <rect width="495" height="215" rx="6"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="455" height="11" rx="5.5"/>
+    </clipPath>
+    <linearGradient id="langHeaderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#00ff88"/>
+    </linearGradient>
+    <linearGradient id="langCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e27"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#langClip)">
+    <rect width="494" height="214" x="0.5" y="0.5" rx="6" fill="url(#langCardBg)" stroke="#00d4ff" stroke-width="1.2" stroke-opacity="0.35"/>
+
+    <g transform="translate(20, 26)">
+      <circle cx="6" cy="-4" r="3.5" fill="#00ff88"/>
+      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="13.5px" fill="url(#langHeaderGrad)" letter-spacing="1">
+        MOST USED LANGUAGES
+      </text>
+      <text x="455" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="500" font-size="11px" fill="#64748b">15 Repos Analyzed</text>
+      <line x1="0" y1="10" x2="455" y2="10" stroke="#00d4ff" stroke-opacity="0.25" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(20, 56)" clip-path="url(#barClip)">
+      <rect width="455" height="11" fill="#1e293b"/>
+      <rect x="0.00" y="0" width="278.73" height="11" fill="#3178c6"/><rect x="278.73" y="0" width="85.86" height="11" fill="#f1e05a"/><rect x="364.59" y="0" width="41.38" height="11" fill="#663399"/><rect x="405.97" y="0" width="24.90" height="11" fill="#e34c26"/><rect x="430.87" y="0" width="15.89" height="11" fill="#A97BFF"/><rect x="446.76" y="0" width="4.47" height="11" fill="#3572A5"/><rect x="451.23" y="0" width="2.67" height="11" fill="#3b82f6"/><rect x="453.91" y="0" width="1.09" height="11" fill="#178600"/>
+    </g>
+
+    <g transform="translate(20, 96)">
+      
+      <g transform="translate(0, 0)">
+        <circle cx="5" cy="-4" r="4.5" fill="#3178c6"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">TypeScript</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">61.2%</text>
+      </g>
+      <g transform="translate(238, 0)">
+        <circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">JavaScript</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">18.8%</text>
+      </g>
+      <g transform="translate(0, 29)">
+        <circle cx="5" cy="-4" r="4.5" fill="#663399"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">CSS</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">9.1%</text>
+      </g>
+      <g transform="translate(238, 29)">
+        <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">HTML</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">5.5%</text>
+      </g>
+      <g transform="translate(0, 58)">
+        <circle cx="5" cy="-4" r="4.5" fill="#A97BFF"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">Kotlin</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">3.5%</text>
+      </g>
+      <g transform="translate(238, 58)">
+        <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">Python</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">1.0%</text>
+      </g>
+      <g transform="translate(0, 87)">
+        <circle cx="5" cy="-4" r="4.5" fill="#3b82f6"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">PowerShell</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">0.6%</text>
+      </g>
+      <g transform="translate(238, 87)">
+        <circle cx="5" cy="-4" r="4.5" fill="#178600"/>
+        <text x="17" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="600" font-size="12.5px" fill="#e2e8f0">C#</text>
+        <text x="217" y="0" text-anchor="end" font-family="'Segoe UI', Ubuntu, sans-serif" font-weight="700" font-size="12px" fill="#94a3b8">0.2%</text>
+      </g>
+    </g>
+  </g>
 </svg>

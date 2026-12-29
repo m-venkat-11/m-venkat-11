@@ -2,7 +2,7 @@ name: Generate Pacman Contribution Graph
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -11,17 +11,40 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-output-branch-maps
+  cancel-in-progress: false
+
 jobs:
   generate:
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check contribution changes
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/update-profile.mjs --check-map=pacman
       - name: Generate Pacman contribution graph SVGs
+        if: steps.check.outputs.should_run == 'true'
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           games: "pacman"
+      - name: Save map sync state
+        if: steps.check.outputs.should_run == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/update-profile.mjs --check-map=pacman --write-state=dist/.sync-pacman.txt
       - name: Push SVGs to output branch
+        if: steps.check.outputs.should_run == 'true'
         uses: crazy-max/ghaction-github-pages@v4
         with:
           build_dir: dist

@@ -230,9 +230,13 @@ class Developer:
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/main/github-stats.svg" alt="GitHub Statistics" width="48%"/>
+  <a href="https://github.com/m-venkat-11">
+    <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/main/github-stats.svg" alt="GitHub Statistics" width="49%"/>
+  </a>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/main/top-languages.svg" alt="Top Languages" width="48%"/>
+  <a href="https://github.com/m-venkat-11">
+    <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/main/top-languages.svg" alt="Top Languages" width="49%"/>
+  </a>
 </p>
 
 ---
@@ -241,12 +245,20 @@ class Developer:
 
 ### 🕹️ Pac-Man Eats My Contributions!
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" width="95%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" width="95%"/>
+  </picture>
 </p>
 
 ### 🐍 Contribution Snake
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/github-snake.svg" alt="GitHub contribution snake" width="95%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/m-venkat-11/m-venkat-11/output/github-snake.svg" alt="GitHub contribution snake" width="95%"/>
+  </picture>
 </p>
 
 

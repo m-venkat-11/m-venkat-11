@@ -2,7 +2,7 @@ name: Generate GitHub Stats
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "15 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -11,32 +11,35 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-main-profile-svgs
+  cancel-in-progress: false
+
 jobs:
   github-metrics:
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: General Stats
-        uses: lowlighter/metrics@latest
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: ${{ github.repository_owner }}
-          template: classic
-          base: header, activity, community, repositories
-          config_timezone: Asia/Kolkata
-          config_display: large
-          config_output: svg
-          filename: github-stats.svg
-      - name: Most Used Languages
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: ${{ github.repository_owner }}
-          template: classic
-          base: ""
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_sections: most-used
-          plugin_languages_colors: github
-          config_timezone: Asia/Kolkata
-          config_output: svg
-          filename: top-languages.svg
+          node-version: "22"
+      - name: Generate Stats, Languages, and Highlights SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/update-profile.mjs --target=stats
+      - name: Commit and Push
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add github-stats.svg top-languages.svg developer-highlights.svg
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update GitHub Stats [skip ci]"
+            git pull --rebase --autostash origin main
+            git push
+          fi
