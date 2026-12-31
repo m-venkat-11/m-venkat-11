@@ -29,7 +29,7 @@
 
     <g transform="translate(20, 56)" clip-path="url(#barClip)">
       <rect width="455" height="11" fill="#1e293b"/>
-      <rect x="0.00" y="0" width="288.35" height="11" fill="#3178c6"/><rect x="288.35" y="0" width="81.18" height="11" fill="#f1e05a"/><rect x="369.53" y="0" width="39.12" height="11" fill="#663399"/><rect x="408.65" y="0" width="23.54" height="11" fill="#e34c26"/><rect x="432.18" y="0" width="15.02" height="11" fill="#A97BFF"/><rect x="447.21" y="0" width="4.23" height="11" fill="#3572A5"/><rect x="451.44" y="0" width="2.53" height="11" fill="#3b82f6"/><rect x="453.96" y="0" width="1.04" height="11" fill="#178600"/>
+      <rect x="0.00" y="0" width="288.38" height="11" fill="#3178c6"/><rect x="288.38" y="0" width="81.16" height="11" fill="#f1e05a"/><rect x="369.54" y="0" width="39.11" height="11" fill="#663399"/><rect x="408.65" y="0" width="23.53" height="11" fill="#e34c26"/><rect x="432.19" y="0" width="15.02" height="11" fill="#A97BFF"/><rect x="447.21" y="0" width="4.23" height="11" fill="#3572A5"/><rect x="451.44" y="0" width="2.53" height="11" fill="#3b82f6"/><rect x="453.96" y="0" width="1.04" height="11" fill="#178600"/>
     </g>
 
     <g transform="translate(20, 96)">
